@@ -14,7 +14,7 @@
     <TargetFrameworks>net48;net11.0;netstandard2.0;netstandard2.1</TargetFrameworks>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <NoWarn>NU1701</NoWarn>
-    <RootNamespace>$(MSBuildProjectName.Replace(" ", "_").Replace(".Common", ""))</RootNamespace>
+    <RootNamespace>Oxide</RootNamespace>
     <PackageId>Oxide.Common</PackageId>
     <LangVersion>Latest</LangVersion>
     <PolySharpUsePublicAccessibilityForGeneratedTypes>True</PolySharpUsePublicAccessibilityForGeneratedTypes>
