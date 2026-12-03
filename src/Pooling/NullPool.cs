@@ -1,11 +1,10 @@
-namespace Oxide.Pooling
+namespace Oxide.Pooling;
+
+internal class NullPool<T> : IPool<T> where T : new()
 {
-    internal class NullPool<T> : IPool<T> where T : new()
-    {
-        public static IPool<T> Instance { get; } = new NullPool<T>();
+    public static IPool<T> Instance { get; } = new NullPool<T>();
 
-        public T Take() => new();
+    public T Take() => new();
 
-        public void Return(T item) { }
-    }
+    public void Return(T item) { }
 }

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project>
-  <Import Project="Sdk.props" Sdk="Microsoft.NET.Sdk"/>
-  <Import Project="..\netfx.props"/>
+  <Import Project="Sdk.props" Sdk="Microsoft.NET.Sdk" />
+  <Import Project="..\netfx.props" />
   <PropertyGroup>
     <Version>2.0.0</Version>
     <Authors>Oxide Team and Contributors</Authors>
@@ -37,11 +37,11 @@
     </PolySharpExcludeGeneratedTypes>
   </PropertyGroup>
   <ItemGroup>
-    <None Include="..\resources\icon.png" Pack="true" PackagePath="\"/>
+    <None Include="..\resources\icon.png" Pack="true" PackagePath="\" />
     <PackageReference Include="PolySharp" Version="1.15.0">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
   </ItemGroup>
-  <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk"/>
+  <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
 </Project>
